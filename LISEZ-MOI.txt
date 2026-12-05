@@ -1,0 +1,1 @@
+Site fantasy V2. Publier les fichiers index.html, styles.css, script.js et decor-fantastique.jpg ensemble a la racine du depot GitHub. Ne pas envoyer le ZIP directement. Le formulaire envoie les reponses a goutard.quentin0@gmail.com via FormSubmit. Tester une soumission apres publication. Visuel dans ce fichier genere avec Microsoft Copilot.
